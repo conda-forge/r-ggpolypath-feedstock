@@ -3,7 +3,7 @@
 
 package:
   name: r-ggpolypath
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 278bcdf0a8d26a1141bf450fb199862dabccdfd357e709d2f12779efad70a3cf
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
